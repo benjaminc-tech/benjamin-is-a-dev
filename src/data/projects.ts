@@ -22,9 +22,9 @@ export const projects: Project[] = [
     tone: "var(--blue-text)",
   },
   {
-    name: "Eleven Eleven Paper Co",
+    name: "The Sacred Hour",
     blurb:
-      "Angel numbers, written up properly, attached to a print shop. An experiment in whether good content can carry a small merch catalog.",
+      "Angel numbers, written up properly, attached to a small engraved jewelry shop. An experiment in whether good content can carry a product catalog.",
     href: "https://elevenelevenpaperco.com",
     meta: "live · content + merch",
     accent: "var(--purple)",
@@ -34,8 +34,8 @@ export const projects: Project[] = [
     name: "Free Reverse Image Search",
     blurb:
       "Multi-engine launcher, an EXIF parser written from scratch, and three perceptual hashes. One file, no server, MIT licensed.",
-    href: "https://github.com/benjaminc-tech/free-reverse-image-search",
-    meta: "open source · MIT",
+    href: "https://freereverseimagesearch.netlify.app",
+    meta: "live · open source, MIT",
     accent: "var(--red)",
     tone: "var(--red-text)",
   },
