@@ -13,15 +13,6 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    name: "Uplift Coach",
-    blurb:
-      "An AI life coach that lives in Telegram. Subscription product, built and run solo: bot, billing, and the marketing site.",
-    href: "https://upliftcoach.netlify.app",
-    meta: "live · subscription",
-    accent: "var(--green)",
-    tone: "var(--green-text)",
-  },
-  {
     name: "GetQRCodePro",
     blurb:
       "QR code generator with a one-time price instead of a subscription, which is most of the pitch. Static site, no backend.",
